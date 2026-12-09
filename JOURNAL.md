@@ -1,4 +1,4 @@
----
+<img width="4284" height="5712" alt="IMG_2336" src="https://github.com/user-attachments/assets/fbb1785d-1d2b-469c-a93b-b31a018be029" /><img width="4284" height="5712" alt="IMG_2336" src="https://github.com/user-attachments/assets/9c0b6eae-da68-4ab3-a460-28386baf6b5a" />---
 title: "Spotify Cassette Player"
 github: "https://github.com/arloawhitman-source/Spotify-Cassette-Player"
 description: "A 3d printed cassette player which shows currently playing songs, lyrics, and albums convers on a small e ink display. It contains 4 buttons to interact with spotify and change the function of the screen"
@@ -96,9 +96,35 @@ I  updated the cad to include pins for both attaching the top and bottom as well
 # November 17, 2026: Soldered the headers for the feather
 <!-- fabricate:entry 3360 -->
 
-I solder the headers to the feather micro controller. I also realised that the headers for the air lift might be flipped so I may have to solder the headers on upside down. This was also my first time doing something like this but it wasn’t too bad
+I soldered the headers to the feather micro controller. I also realised that the headers for the air lift might be flipped so I may have to solder the headers on upside down. This was also my first time doing something like this but it wasn’t too bad
 
 ![](https://fabricate.hackclub-assets.com/50abe3db46e6a143fd667b4d805a652c38300c0427e813311a58c028f3bafca1/image-jpeg/IMG_2209.jpeg)
 ![](https://fabricate.hackclub-assets.com/2fbb41140301ce21325299803d75e46c1be6b3973d7df93260d2bc2693b48e44/image-jpeg/IMG_2208.jpeg)
 
 **Total time spent: 1h 30m**
+
+#November 22, 2026: Updated Code To Work Without WIFI
+
+I updated my code to work without the airlift so I could test the screen and microcontroller this took quite a bit because the libraries needed for the display were different then i originally planned. I got the text working first while i was waiting for my custom PCBs to arrive. I am also uploading this journal quite a bit after because i haven't had time to upload or had access to my actual PC.
+<img width="552" height="660" alt="Screenshot 2026-12-09 164453" src="https://github.com/user-attachments/assets/966c040c-fb18-4853-b3d4-813393ea0a75" />
+<img width="467" height="561" alt="Screenshot 2026-12-09 164433" src="https://github.com/user-attachments/assets/3e053125-ebaa-4ddb-a80d-6325213250a7" />
+<img width="471" height="718" alt="Screenshot 2026-12-09 164427" src="https://github.com/user-attachments/assets/b5970500-6af2-4208-bb46-61630b2ce2bd" />
+
+**Total time spent: 2h 45m**
+
+#December 1, 2026: Updated my code to get the album cover with WIFI
+
+I wrote some new code this week that uses the airlift to communicate to my own custom website that holds a downscaled image for it to download onto its ram. I wired in the airlift with a breadboard and worked out bugs, mostly these had to do with outdated libraries for the screen or trying to download too much data to the thinkink feather 2040.
+
+<img width="547" height="462" alt="Screenshot 2026-12-09 164420" src="https://github.com/user-attachments/assets/a3ac3de3-bd19-4226-84d9-eba7d0ffb557" />
+<img width="551" height="722" alt="Screenshot 2026-12-09 164416" src="https://github.com/user-attachments/assets/b9c78a3b-6a7f-4d12-b392-aa17d969d279" />
+
+**Total time spent: 4h 30m**
+
+# December 7, 2026: Soldered to my pcb
+
+I finally got my PCB so i soldered on all my components which went fairly quickly, however after running my newest code ive found an error where it sometimes takes an entire song to download its data, I thought i resolved this earlier by deleting data from ram before fetching new data so i'm not entirely sure why its happening but will be a problem for the next time I work on this project.
+<img width="553" height="431" alt="Screenshot 2026-12-09 164424" src="https://github.com/user-attachments/assets/dcb3b9f3-e78f-4ea3-9a6c-a77534098484" />
+<img width="546" height="727" alt="Screenshot 2026-12-09 164411" src="https://github.com/user-attachments/assets/209942e9-e57d-4c88-a913-3de5f9248354" />
+
+**Total time spent: 1h 15m**
