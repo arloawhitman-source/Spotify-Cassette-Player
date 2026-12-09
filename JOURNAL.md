@@ -1,4 +1,4 @@
-<img width="4284" height="5712" alt="IMG_2336" src="https://github.com/user-attachments/assets/fbb1785d-1d2b-469c-a93b-b31a018be029" /><img width="4284" height="5712" alt="IMG_2336" src="https://github.com/user-attachments/assets/9c0b6eae-da68-4ab3-a460-28386baf6b5a" />---
+---
 title: "Spotify Cassette Player"
 github: "https://github.com/arloawhitman-source/Spotify-Cassette-Player"
 description: "A 3d printed cassette player which shows currently playing songs, lyrics, and albums convers on a small e ink display. It contains 4 buttons to interact with spotify and change the function of the screen"
@@ -6,15 +6,6 @@ created_at: "2026-10-26"
 total_time: "16h 30m"
 ---
 
-Title: Spotify Cassette Player
-
-Github: https://github.com/arloawhitman-source/Spotify-Cassette-Player
-
-Description: A small display to show current song on spotify as well as control spotify via the device.
-
-Created_at: 2026-10-26
-
-total_time: 10.5h
 
 # October 26, 2026: Creating A PCB And Model For The Board
 <!-- fabricate:entry 1438 -->
