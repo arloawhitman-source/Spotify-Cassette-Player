@@ -1,3 +1,6 @@
+#THIS IS AN OLD VERSION DO NOT RUN DOESNT WORK USE FINAL.PY INSTEAD
+
+
 import time
 import board
 import digitalio
